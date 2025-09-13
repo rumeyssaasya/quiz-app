@@ -1,0 +1,11 @@
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+}
+
+.dropdown-select {
+    font-size: 20px;
+    ;
+}

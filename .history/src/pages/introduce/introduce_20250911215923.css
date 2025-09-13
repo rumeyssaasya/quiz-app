@@ -1,0 +1,25 @@
+.introduce {
+    width: 100%;
+    height: 100vh;
+    background-image: linear-gradient(#d0dbe5, #6B81F2FF);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.introduce-container {
+    max-width: 500px;
+    width: 100%;
+    height: 250px;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid transparent;
+    box-shadow: 1px 3px rgb(121, 121, 121);
+}
+
+.introduce-btn {
+    cursor: pointer;
+}

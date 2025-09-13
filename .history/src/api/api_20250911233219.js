@@ -1,0 +1,3 @@
+export const fetchQuiz =async(difficulty,amount)=>{
+    const url = ``
+}

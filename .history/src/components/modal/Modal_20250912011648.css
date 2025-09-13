@@ -1,0 +1,22 @@
+.modal {
+    text-align: center;
+
+}
+
+.modal-title {
+    font-weight: bold;
+}
+
+.modal-btn {
+    margin-top: 20px;
+    background-color: #8227fa;
+    color: #fff;
+    cursor: pointer;
+    border-radius: 10px;
+    width: 160px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}

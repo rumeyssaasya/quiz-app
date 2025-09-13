@@ -1,0 +1,19 @@
+import React from 'react'
+
+function QuestionCard({questionData,score, setScore,count,setCount,modal,setModal}) {
+    const approvedChoice = ()=>{
+
+    }
+  return (
+    <div className='question-card'>
+        <div>{count +1}/10 - {questionData[count]?.question}</div>
+        {
+            questionData[count]?answers?.map((answer,i) => (
+                <button onClick={approvedChoice} key={i} value={answer}>{answer}</button>
+            ))
+        }
+    </div>
+  )
+}
+
+export default QuestionCard

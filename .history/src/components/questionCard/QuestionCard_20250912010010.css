@@ -1,0 +1,40 @@
+.question-card {
+    max-width: 500px;
+    width: 100%;
+}
+
+.question-card-title {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bolder;
+    color: rgb(233, 231, 231);
+    margin-bottom: 30px;
+}
+
+.question-answer-btns {
+    font-size: 15px;
+    border: 1px solid lightgray;
+    cursor: pointer;
+    width: 45%;
+    margin: 10px;
+    padding: 10px 0;
+    border-radius: 5px;
+}
+
+.question-answer-btns:hover {
+    background-color: #7217cc;
+    color: white;
+}
+
+.question-card-timer {
+    font-size: 25px;
+    width: 45px;
+    height: 45px;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: antiquewhite;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

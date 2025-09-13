@@ -1,0 +1,39 @@
+import React, { useEffect, useState } from 'react'
+import './QuestionCard.css'
+
+function QuestionCard({questionData,score, setScore,count,setCount,modal,setModal}) {
+
+    const [timer,setTimer]= useState(30)
+
+    const approvedChoice = (e) => {
+        console.log(e.currentTarget.value)
+        const checkAnswer = e.currentTarget.value == questionData[count]?.correct_answer
+        console.log(checkAnswer)
+        if(checkAnswer){
+            setScore(score + 100)
+        }
+        setCount(count+1)
+
+        if(count == 9) setModal(true)
+    }
+
+    useEffect(()=>{
+        const interval =setInterval(()=>{
+            setTimer(timer-1)
+        },1000)
+    },[interval])
+
+  return (
+    <div className='question-card'>
+        <div className="question-card-timer">{timer}</div>
+        <div className='question-card-title'>{count +1}/10 - {questionData[count]?.question}</div>
+        {
+            questionData[count]?.answers?.map((answer,i) => (
+                <button className='question-answer-btns' onClick={approvedChoice} key={i} value={answer}>{answer}</button>
+            ))
+        }
+    </div>
+  )
+}
+
+export default QuestionCard

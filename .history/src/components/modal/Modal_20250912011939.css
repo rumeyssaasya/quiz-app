@@ -1,0 +1,31 @@
+.modal {
+    text-align: center;
+
+}
+
+.modal-title {
+    font-weight: bolder;
+    color: antiquewhite;
+    border-radius: 10px;
+    padding: 5px 15px;
+    background-color: rgb(77, 25, 196);
+}
+
+.modal-btn {
+    margin-top: 20px;
+    color: #49379a;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 10px;
+    width: 160px;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    background-color: rgb(160, 160, 160);
+}
+
+.modal-btn:hover {
+    background-color: #8227fa;
+}

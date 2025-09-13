@@ -1,0 +1,26 @@
+import React, { useState } from 'react'
+import './QuestionCard.css'
+
+function QuestionCard({questionData,score, setScore,count,setCount,modal,setModal}) {
+
+    const [timer,setTimer]= useState(30)
+
+    const approvedChoice = (e) => {
+        console.log(e.currentTarget.value)
+        const checkAnswer = e.currentTarget.value == questionData[count]?.correct_answer
+        console.log(checkAnswer)
+    }
+
+  return (
+    <div className='question-card'>
+        <div className='question-card-title'>{count +1}/10 - {questionData[count]?.question}</div>
+        {
+            questionData[count]?.answers?.map((answer,i) => (
+                <button className='question-answer-btns' onClick={approvedChoice} key={i} value={answer}>{answer}</button>
+            ))
+        }
+    </div>
+  )
+}
+
+export default QuestionCard

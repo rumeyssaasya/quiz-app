@@ -1,0 +1,14 @@
+import React from 'react'
+import "./introduce.css"
+
+function introduce() {
+  return (
+    <div className='introduce'>
+        <div className="introduce-container">
+
+        </div>
+    </div>
+  )
+}
+
+export default introduce
